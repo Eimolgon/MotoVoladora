@@ -7,5 +7,28 @@ import matplotlib.pyplot as plt
 #-----
 # Create symbols
 
-phi, psi, Delta, delta, beta, mu = sp.symbols('vraphi, psi, Delta, delta, beta, mu')
+
+
+
+
+# Angles
+
+phi, psi, Delta, delta, beta, theta = sp.symbols('vraphi, psi, Delta, delta, beta, theta')
+
+
+# Aerodynamics
+
+# Forces
+
+# Tyres
+
+# Parameters
+
+# Inertias
+
+# Frames
+
+# Points
+
+# Constants
 
