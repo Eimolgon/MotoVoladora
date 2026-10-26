@@ -9,8 +9,6 @@ import matplotlib.pyplot as plt
 
 
 
-
-
 # Angles
 
 phi, psi, Delta, delta, beta, theta = sp.symbols('vraphi, psi, Delta, delta, beta, theta')
