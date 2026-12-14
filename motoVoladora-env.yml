@@ -1,0 +1,16 @@
+name: motoVoladora
+channels:
+  - conda-forge
+dependencies:
+  - ipython==8.37.0
+  - matplotlib==3.10.3
+  - notebook==7.4.3
+  - numpy==2.2.6
+  - python==3.12.11
+  - scikits.odes==3.1.1
+  - scipy==1.16.0
+  - sympy==1.14.0
+  - ipympl==0.9.7
+  - pythreejs==2.4.2
+  - pandas
+  - python>3.12
